@@ -1,0 +1,23 @@
+# build output, except the deploy script
+build/*
+!build/deploy.ps1
+
+# local backups made by build/deploy.ps1
+backups/
+
+# logs written by the plugin next to the ASI
+*.log
+*.csv
+
+# scratch folders kept out of the repository
+.re/
+.workflow/
+.unlazy/
+docs/
+GATES.md
+results/
+tools/
+
+# windows junk
+Thumbs.db
+desktop.ini
